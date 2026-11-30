@@ -1,8 +1,8 @@
 {
-  "erstellt_utc": "2026-11-28 05:19",
-  "erstellt_berlin": "2026-11-28 06:19",
-  "letzter_handelstag": "2026-11-27",
-  "erwarteter_handelstag": "2026-11-27",
+  "erstellt_utc": "2026-11-30 23:35",
+  "erstellt_berlin": "2026-12-01 00:35",
+  "letzter_handelstag": "2026-11-30",
+  "erwarteter_handelstag": "2026-11-30",
   "stand_aktuell": true,
   "aktien_gesamt": 612,
   "aktien_aktuell": 612,
@@ -15,13 +15,16 @@
   "abruf": {
     "art": "fortlaufend",
     "kurz_geladen": 987,
-    "voll_nachgeladen": 3,
+    "voll_nachgeladen": 4,
     "gruende": {
-      "kurze Historie": 3
+      "kurze Historie": 3,
+      "keine Überlappung": 1
     },
-    "nachgeladen_beispiele": [],
+    "nachgeladen_beispiele": [
+      "CBSH"
+    ],
     "nachladen_gescheitert": [],
-    "aus_bestand_ergaenzt": 1,
+    "aus_bestand_ergaenzt": 0,
     "ohne_antwort": 0
   },
   "quelle": "Yahoo Finance über yfinance 1.8.0",
