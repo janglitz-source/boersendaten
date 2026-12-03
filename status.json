@@ -1,16 +1,15 @@
 {
-  "erstellt_utc": "2026-12-03 00:31",
-  "erstellt_berlin": "2026-12-03 01:31",
+  "erstellt_utc": "2026-12-03 06:42",
+  "erstellt_berlin": "2026-12-03 07:42",
   "letzter_handelstag": "2026-12-02",
   "erwarteter_handelstag": "2026-12-02",
   "stand_aktuell": true,
   "aktien_gesamt": 612,
   "aktien_aktuell": 611,
   "zusatz_gesamt": 346,
-  "zusatz_aktuell": 344,
+  "zusatz_aktuell": 345,
   "aktien_veraltet": [
     "AES",
-    "TECH",
     "VAL"
   ],
   "fehlend": [],
