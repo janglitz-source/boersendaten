@@ -1,6 +1,6 @@
 {
-  "erstellt_utc": "2026-12-04 00:20",
-  "erstellt_berlin": "2026-12-04 01:20",
+  "erstellt_utc": "2026-12-04 05:31",
+  "erstellt_berlin": "2026-12-04 06:31",
   "letzter_handelstag": "2026-12-03",
   "erwarteter_handelstag": "2026-12-03",
   "stand_aktuell": true,
@@ -17,17 +17,14 @@
   "zeitraum": "5y",
   "abruf": {
     "art": "fortlaufend",
-    "kurz_geladen": 987,
+    "kurz_geladen": 986,
     "voll_nachgeladen": 4,
     "gruende": {
-      "kurze Historie": 3,
-      "keine Überlappung": 1
+      "kurze Historie": 4
     },
-    "nachgeladen_beispiele": [
-      "AES"
-    ],
+    "nachgeladen_beispiele": [],
     "nachladen_gescheitert": [],
-    "aus_bestand_ergaenzt": 1,
+    "aus_bestand_ergaenzt": 2,
     "ohne_antwort": 0
   },
   "quelle": "Yahoo Finance über yfinance 1.8.0",
