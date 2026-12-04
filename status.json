@@ -1,15 +1,15 @@
 {
-  "erstellt_utc": "2026-12-03 06:42",
-  "erstellt_berlin": "2026-12-03 07:42",
-  "letzter_handelstag": "2026-12-02",
-  "erwarteter_handelstag": "2026-12-02",
+  "erstellt_utc": "2026-12-04 00:20",
+  "erstellt_berlin": "2026-12-04 01:20",
+  "letzter_handelstag": "2026-12-03",
+  "erwarteter_handelstag": "2026-12-03",
   "stand_aktuell": true,
   "aktien_gesamt": 612,
   "aktien_aktuell": 611,
   "zusatz_gesamt": 346,
   "zusatz_aktuell": 345,
   "aktien_veraltet": [
-    "AES",
+    "TECH",
     "VAL"
   ],
   "fehlend": [],
@@ -18,13 +18,16 @@
   "abruf": {
     "art": "fortlaufend",
     "kurz_geladen": 987,
-    "voll_nachgeladen": 3,
+    "voll_nachgeladen": 4,
     "gruende": {
-      "kurze Historie": 3
+      "kurze Historie": 3,
+      "keine Überlappung": 1
     },
-    "nachgeladen_beispiele": [],
+    "nachgeladen_beispiele": [
+      "AES"
+    ],
     "nachladen_gescheitert": [],
-    "aus_bestand_ergaenzt": 0,
+    "aus_bestand_ergaenzt": 1,
     "ohne_antwort": 0
   },
   "quelle": "Yahoo Finance über yfinance 1.8.0",
