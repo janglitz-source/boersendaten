@@ -1,8 +1,8 @@
 {
-  "erstellt_utc": "2026-12-04 05:31",
-  "erstellt_berlin": "2026-12-04 06:31",
-  "letzter_handelstag": "2026-12-03",
-  "erwarteter_handelstag": "2026-12-03",
+  "erstellt_utc": "2026-12-04 23:29",
+  "erstellt_berlin": "2026-12-05 00:29",
+  "letzter_handelstag": "2026-12-04",
+  "erwarteter_handelstag": "2026-12-04",
   "stand_aktuell": true,
   "aktien_gesamt": 612,
   "aktien_aktuell": 611,
@@ -24,7 +24,7 @@
     },
     "nachgeladen_beispiele": [],
     "nachladen_gescheitert": [],
-    "aus_bestand_ergaenzt": 2,
+    "aus_bestand_ergaenzt": 1,
     "ohne_antwort": 0
   },
   "quelle": "Yahoo Finance über yfinance 1.8.0",
