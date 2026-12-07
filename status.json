@@ -1,14 +1,15 @@
 {
-  "erstellt_utc": "2026-12-05 05:21",
-  "erstellt_berlin": "2026-12-05 06:21",
-  "letzter_handelstag": "2026-12-04",
-  "erwarteter_handelstag": "2026-12-04",
+  "erstellt_utc": "2026-12-07 23:32",
+  "erstellt_berlin": "2026-12-08 00:32",
+  "letzter_handelstag": "2026-12-07",
+  "erwarteter_handelstag": "2026-12-07",
   "stand_aktuell": true,
   "aktien_gesamt": 612,
   "aktien_aktuell": 611,
   "zusatz_gesamt": 346,
-  "zusatz_aktuell": 345,
+  "zusatz_aktuell": 344,
   "aktien_veraltet": [
+    "AES",
     "TECH",
     "VAL"
   ],
@@ -18,11 +19,14 @@
   "abruf": {
     "art": "fortlaufend",
     "kurz_geladen": 986,
-    "voll_nachgeladen": 4,
+    "voll_nachgeladen": 5,
     "gruende": {
-      "kurze Historie": 4
+      "kurze Historie": 4,
+      "keine Überlappung": 1
     },
-    "nachgeladen_beispiele": [],
+    "nachgeladen_beispiele": [
+      "SITM"
+    ],
     "nachladen_gescheitert": [],
     "aus_bestand_ergaenzt": 1,
     "ohne_antwort": 0
