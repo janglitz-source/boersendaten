@@ -1,6 +1,6 @@
 {
-  "erstellt_utc": "2026-12-07 23:32",
-  "erstellt_berlin": "2026-12-08 00:32",
+  "erstellt_utc": "2026-12-08 05:23",
+  "erstellt_berlin": "2026-12-08 06:23",
   "letzter_handelstag": "2026-12-07",
   "erwarteter_handelstag": "2026-12-07",
   "stand_aktuell": true,
@@ -18,15 +18,12 @@
   "zeitraum": "5y",
   "abruf": {
     "art": "fortlaufend",
-    "kurz_geladen": 986,
+    "kurz_geladen": 985,
     "voll_nachgeladen": 5,
     "gruende": {
-      "kurze Historie": 4,
-      "keine Überlappung": 1
+      "kurze Historie": 5
     },
-    "nachgeladen_beispiele": [
-      "SITM"
-    ],
+    "nachgeladen_beispiele": [],
     "nachladen_gescheitert": [],
     "aus_bestand_ergaenzt": 1,
     "ohne_antwort": 0
