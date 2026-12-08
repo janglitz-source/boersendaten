@@ -1,8 +1,8 @@
 {
-  "erstellt_utc": "2026-12-08 05:23",
-  "erstellt_berlin": "2026-12-08 06:23",
-  "letzter_handelstag": "2026-12-07",
-  "erwarteter_handelstag": "2026-12-07",
+  "erstellt_utc": "2026-12-08 23:32",
+  "erstellt_berlin": "2026-12-09 00:32",
+  "letzter_handelstag": "2026-12-08",
+  "erwarteter_handelstag": "2026-12-08",
   "stand_aktuell": true,
   "aktien_gesamt": 612,
   "aktien_aktuell": 611,
@@ -18,10 +18,10 @@
   "zeitraum": "5y",
   "abruf": {
     "art": "fortlaufend",
-    "kurz_geladen": 985,
-    "voll_nachgeladen": 5,
+    "kurz_geladen": 986,
+    "voll_nachgeladen": 4,
     "gruende": {
-      "kurze Historie": 5
+      "kurze Historie": 4
     },
     "nachgeladen_beispiele": [],
     "nachladen_gescheitert": [],
