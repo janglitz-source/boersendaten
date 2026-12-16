@@ -1,6 +1,6 @@
 {
-  "erstellt_utc": "2026-12-15 23:50",
-  "erstellt_berlin": "2026-12-16 00:50",
+  "erstellt_utc": "2026-12-16 04:59",
+  "erstellt_berlin": "2026-12-16 05:59",
   "letzter_handelstag": "2026-12-15",
   "erwarteter_handelstag": "2026-12-15",
   "stand_aktuell": true,
@@ -25,7 +25,7 @@
     },
     "nachgeladen_beispiele": [],
     "nachladen_gescheitert": [],
-    "aus_bestand_ergaenzt": 1,
+    "aus_bestand_ergaenzt": 976,
     "ohne_antwort": 0
   },
   "quelle": "Yahoo Finance über yfinance 1.8.0",
