@@ -1,9 +1,9 @@
 {
-  "erstellt_utc": "2026-12-25 11:37",
-  "erstellt_berlin": "2026-12-25 12:37",
+  "erstellt_utc": "2026-12-26 02:36",
+  "erstellt_berlin": "2026-12-26 03:36",
   "letzter_handelstag": "2026-12-24",
-  "erwarteter_handelstag": "2026-12-24",
-  "stand_aktuell": true,
+  "erwarteter_handelstag": "2026-12-25",
+  "stand_aktuell": false,
   "aktien_gesamt": 612,
   "aktien_aktuell": 611,
   "zusatz_gesamt": 346,
